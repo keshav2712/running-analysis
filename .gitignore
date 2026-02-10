@@ -1,0 +1,78 @@
+# ===================
+# Personal Data Files
+# ===================
+
+# Apple Health Export (contains personal health data)
+data/
+*.zip
+
+# ===================
+# API Credentials
+# ===================
+
+# Strava API credentials (contains OAuth tokens)
+strava/strava_config.json
+
+# Strava API cache (cached API responses with personal data)
+strava/cache/*.json
+!strava/cache/.gitkeep
+
+# ===================
+# Python
+# ===================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# ===================
+# IDE / Editor
+# ===================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===================
+# OS Generated
+# ===================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ===================
+# Logs & Temp Files
+# ===================
+*.log
+*.tmp
+*.temp

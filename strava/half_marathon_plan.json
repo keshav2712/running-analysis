@@ -1,0 +1,179 @@
+{
+  "analysis": {
+    "total_runs": 47,
+    "runs_with_hr": 36,
+    "stats": {
+      "recent_ride_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0,
+        "achievement_count": 0
+      },
+      "all_ride_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0
+      },
+      "recent_run_totals": {
+        "count": 12,
+        "distance": 73565.20000000001,
+        "moving_time": 31959,
+        "elapsed_time": 32013,
+        "elevation_gain": 312.4,
+        "achievement_count": 0
+      },
+      "all_run_totals": {
+        "count": 47,
+        "distance": 227855.7,
+        "moving_time": 108403,
+        "elapsed_time": 109673,
+        "elevation_gain": 737.0
+      },
+      "recent_swim_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0,
+        "achievement_count": 0
+      },
+      "all_swim_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0
+      },
+      "ytd_ride_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0
+      },
+      "ytd_run_totals": {
+        "count": 15,
+        "distance": 89822,
+        "moving_time": 40634.0,
+        "elapsed_time": 40752.0,
+        "elevation_gain": 368.4
+      },
+      "ytd_swim_totals": {
+        "count": 0,
+        "distance": 0,
+        "moving_time": 0,
+        "elapsed_time": 0,
+        "elevation_gain": 0
+      }
+    },
+    "metrics": {
+      "avg_distance_km": 4.85,
+      "max_distance_km": 10.25,
+      "min_distance_km": 1.82,
+      "avg_pace_min_per_km": 8.14,
+      "fastest_pace_min_per_km": 5.09,
+      "slowest_pace_min_per_km": 17.11,
+      "avg_heart_rate": 160.8,
+      "max_heart_rate_observed": 201.0
+    },
+    "weekly": {
+      "avg_weekly_distance_km": 14.8,
+      "max_weekly_distance_km": 20.32,
+      "avg_runs_per_week": 2.6
+    },
+    "heart_rate_zones": {
+      "zone1_recovery": {
+        "min": 100,
+        "max": 120,
+        "description": "Recovery/Warm-up"
+      },
+      "zone2_easy": {
+        "min": 120,
+        "max": 140,
+        "description": "Easy/Aerobic Base"
+      },
+      "zone3_aerobic": {
+        "min": 140,
+        "max": 160,
+        "description": "Aerobic/Marathon Pace"
+      },
+      "zone4_threshold": {
+        "min": 160,
+        "max": 180,
+        "description": "Threshold/Tempo"
+      },
+      "zone5_vo2max": {
+        "min": 180,
+        "max": 201.0,
+        "description": "VO2 Max/Speed"
+      }
+    },
+    "estimated_max_hr": 201.0,
+    "intensity_distribution": {
+      "easy_runs": 12,
+      "tempo_runs": 14,
+      "hard_runs": 10,
+      "easy_percentage": 33.3
+    },
+    "long_runs": {
+      "count": 4,
+      "max_distance_km": 10.25,
+      "avg_pace_long_runs": 6.53
+    }
+  },
+  "estimates": {
+    "5k_pace_sec_per_km": 305.5140093728188,
+    "5k_time_estimate": 1527.570046864094,
+    "half_marathon_estimate": 7028.009372633627,
+    "10k_pace_sec_per_km": 314.2377709703225,
+    "10k_time_estimate": 3142.3777097032253,
+    "half_marathon_from_10k": 6934.222743269337
+  },
+  "plan": {
+    "race_date": "2026-08-06",
+    "weeks_until_race": 25,
+    "current_fitness": {
+      "weekly_volume_km": 14.8,
+      "longest_run_km": 10.25,
+      "avg_pace_min_per_km": 8.14
+    },
+    "training_paces": {
+      "easy_pace": "9:08/km",
+      "tempo_pace": "7:38/km",
+      "long_run_pace": "8:38/km",
+      "race_pace_target": "8:08/km"
+    },
+    "phases": [
+      {
+        "name": "Base Building",
+        "weeks": "1-8",
+        "focus": "Build aerobic base, increase weekly mileage gradually",
+        "weekly_increase": "10% per week",
+        "long_run_target": "12-14 km by end of phase"
+      },
+      {
+        "name": "Build Phase",
+        "weeks": "9-16",
+        "focus": "Introduce tempo runs, increase long run distance",
+        "long_run_target": "16-18 km by end of phase"
+      },
+      {
+        "name": "Peak Phase",
+        "weeks": "17-22",
+        "focus": "Race-specific workouts, peak long runs",
+        "long_run_target": "18-20 km"
+      },
+      {
+        "name": "Taper",
+        "weeks": "23-26",
+        "focus": "Reduce volume, maintain intensity, rest for race",
+        "volume_reduction": "40-60% reduction"
+      }
+    ],
+    "weekly_schedule": []
+  }
+}
