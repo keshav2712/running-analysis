@@ -33,10 +33,10 @@ class StravaCache:
         Initialize the cache.
 
         Args:
-            cache_dir: Directory to store cache files. Defaults to strava/cache/
+            cache_dir: Directory to store cache files. Defaults to data/strava_cache/
         """
         if cache_dir is None:
-            cache_dir = Path(__file__).parent / "cache"
+            cache_dir = Path(__file__).parent.parent / "data" / "strava_cache"
         self.cache_dir = Path(cache_dir)
         self.cache_dir.mkdir(parents=True, exist_ok=True)
         

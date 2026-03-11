@@ -8,7 +8,7 @@ import json
 from datetime import datetime, timedelta
 from collections import defaultdict
 from pathlib import Path
-from .strava_api import StravaClient, format_pace, format_duration
+from .client import StravaClient, format_pace, format_duration
 import statistics
 
 
@@ -303,7 +303,7 @@ if __name__ == '__main__':
         'estimates': estimates,
         'plan': plan
     }
-    output_path = Path(__file__).parent / "half_marathon_plan.json"
+    output_path = Path(__file__).parent.parent / "data" / "output" / "half_marathon_plan.json"
     with open(output_path, 'w') as f:
         json.dump(output, f, indent=2, default=str)
     print(f"\n✓ Full analysis saved to {output_path}")

@@ -11,7 +11,7 @@ from pathlib import Path
 from datetime import datetime
 from typing import Optional, List, Dict, Any
 
-from .strava_cache import StravaCache
+from .cache import StravaCache
 
 
 class StravaClient:
@@ -29,8 +29,8 @@ class StravaClient:
             use_cache: Whether to enable caching (default: True)
         """
         if config_path is None:
-            # Default to strava_config.json in the same directory as this module
-            config_path = Path(__file__).parent / "strava_config.json"
+            # Default to config/strava_config.json in the project root
+            config_path = Path(__file__).parent.parent / "config" / "strava_config.json"
         self.config_path = Path(config_path)
         self.config = self._load_config()
         self._ensure_valid_token()
@@ -57,7 +57,7 @@ class StravaClient:
         if not all([config["client_id"], config["client_secret"], config["refresh_token"]]):
             raise ValueError(
                 f"Strava config not found. Create {self.config_path} or set environment variables.\n"
-                "Run: python strava_api.py --setup"
+                "Run: python -m strava.client --setup"
             )
         return config
 
@@ -242,6 +242,7 @@ def format_pace(speed_mps: float) -> str:
 
 def format_duration(seconds: int) -> str:
     """Format seconds to HH:MM:SS or MM:SS."""
+    seconds = int(seconds)
     hours = seconds // 3600
     minutes = (seconds % 3600) // 60
     secs = seconds % 60
@@ -320,7 +321,7 @@ def setup_config():
         "athlete_name": f"{data['athlete']['firstname']} {data['athlete']['lastname']}"
     }
 
-    config_path = Path(__file__).parent / "strava_config.json"
+    config_path = Path(__file__).parent.parent / "config" / "strava_config.json"
     with open(config_path, 'w') as f:
         json.dump(config, f, indent=2)
 

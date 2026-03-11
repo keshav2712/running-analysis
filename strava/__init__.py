@@ -7,7 +7,7 @@ This module contains tools for:
 - Half marathon training plan generation and analysis
 """
 
-from .strava_api import (
+from .client import (
     StravaClient,
     format_pace,
     format_duration,
@@ -15,7 +15,7 @@ from .strava_api import (
     print_activities_table,
     setup_config,
 )
-from .half_marathon_analysis import (
+from .analysis import (
     analyze_running_data,
     calculate_hr_zones,
     estimate_race_times,

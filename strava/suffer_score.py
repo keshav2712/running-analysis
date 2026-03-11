@@ -11,7 +11,7 @@ from pathlib import Path
 from typing import List, Dict, Optional
 import statistics
 
-from .strava_api import StravaClient, format_pace, format_duration
+from .client import StravaClient, format_pace, format_duration
 
 
 def get_activities_in_date_range(client: StravaClient, days: int = 30) -> List[Dict]:
@@ -169,7 +169,7 @@ def main(days: int = 30):
     print_suffer_score_report(analysis)
     
     # Save to JSON
-    output_path = Path(__file__).parent / "suffer_score_analysis.json"
+    output_path = Path(__file__).parent.parent / "data" / "output" / "suffer_score_analysis.json"
     with open(output_path, 'w') as f:
         json.dump(analysis, f, indent=2, default=str)
     print(f"\n✓ Full analysis saved to {output_path}")

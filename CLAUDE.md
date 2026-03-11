@@ -28,9 +28,9 @@ When analyzing my training, consider how gym and badminton sessions impact my ru
 
 ## My Data Source
 
-- **Strava**: Use `strava/strava_api.py` to fetch my runs, pace, heart rate, and suffer scores
-- **Training plan**: `strava/HALF_MARATHON_TRAINING_PLAN.md` - my current goal plan
-- **Analysis tools**: `strava/half_marathon_analysis.py` for detailed run analysis
+- **Strava**: Use `strava/client.py` to fetch my runs, pace, heart rate, and suffer scores
+- **Training plan**: `docs/HALF_MARATHON_TRAINING_PLAN.md` - my current goal plan
+- **Analysis tools**: `strava/analysis.py` for detailed run analysis
 
 ## How I'll Interact With You
 

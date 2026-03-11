@@ -11,11 +11,14 @@ data/
 # ===================
 
 # Strava API credentials (contains OAuth tokens)
-strava/strava_config.json
+config/strava_config.json
 
 # Strava API cache (cached API responses with personal data)
-strava/cache/*.json
-!strava/cache/.gitkeep
+data/strava_cache/*.json
+!data/strava_cache/.gitkeep
+
+# Analysis output data
+data/output/
 
 # ===================
 # Python
